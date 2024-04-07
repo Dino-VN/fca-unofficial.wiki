@@ -46,4 +46,4 @@ login(
 - Cách đễ nhất để lấy là dùng [cái này](/c3cbot/c3c-fbstate)
 # Chưa hiểu api, message là gì ????
 - Trong `api` có gì 🤔 xem tại [đây]()
-- Còn `message` là cái gì ????? [vô đây nhé](/Dino-VN/fca-unofficial/wiki/Mqtt-events)
+- Vậy còn `message` là cái gì ????? [vô đây nhé](/Dino-VN/fca-unofficial/wiki/Mqtt-events)
