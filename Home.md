@@ -1,4 +1,3 @@
-Welcome to the fca-unofficial wiki!
 # Cài Đặt
 ```sh
 npm install dinovn-fca
