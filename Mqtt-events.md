@@ -298,10 +298,10 @@ Similar to how messages can vary based on their `type`, so too can the `attachme
 
 ```js
 const fs = require("fs");
-const login = require("fca-unofficial");
+const login = require("dinovn-fca");
 
-// Simple echo bot. He'll repeat anything that you say.
-// Will stop when you say '/stop'
+// Đoạn code đơn giản bot chat lại mọi thử bạn nhăn
+// Nhưng sẽ dùng nếu bạn nhắn '/stop'
 
 login(
     { appState: JSON.parse(fs.readFileSync("appstate.json", "utf8")) },
