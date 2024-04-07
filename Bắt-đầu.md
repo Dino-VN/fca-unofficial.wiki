@@ -1,11 +1,10 @@
-# Bắt đầu
-## Cài Đặt
+# Cài Đặt
 ```sh
 npm install dinovn-fca
 yarn add dinovn-fca
 pnpm add dinovn-fca
 ```
-## Ví dụ sử dụng
+# Ví dụ sử dụng
 Cài đặt dinovn-fca
 ```sh
 npm install dinovn-fca
