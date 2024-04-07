@@ -44,6 +44,6 @@ login(
 ```
 ### Sao để lấy appstate
 - Cách đễ nhất để lấy là dùng [cái này](/c3cbot/c3c-fbstate)
-## api, message là gì ????
+# Chưa hiểu api, message là gì ????
 - Trong `api` có gì 🤔 xem tại [đây]()
 - Còn `message` là cái gì ????? [vô đây nhé](/Dino-VN/fca-unofficial/wiki/Mqtt-events)
