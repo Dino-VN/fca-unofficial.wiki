@@ -33,6 +33,7 @@ login(
   { appState: JSON.parse(fs.readFileSync("./appstate.json", "utf8")) },
   (err, api) => {
     if (err) return console.error(err);
+
     api.listenMqtt((err, message) => {
       if (err) return console.error(err);
       console.log(message);
@@ -42,6 +43,7 @@ login(
 );
 ```
 ### Sao để lấy appstate
+- Cách đễ nhất để lấy là dùng [cái này](/c3cbot/c3c-fbstate)
 ## api, message là gì ????
 - Trong `api` có gì 🤔 xem tại [đây]()
-- Còn `message` là cái gì ????? [vô đây nhé]()
+- Còn `message` là cái gì ????? [vô đây nhé](/Dino-VN/fca-unofficial/wiki/Mqtt-events)
